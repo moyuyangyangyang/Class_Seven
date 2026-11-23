@@ -1,8 +1,8 @@
 window.classFundStore = {
     version: 1,
     totalBudget: 3200,
-    generatedAt: "2026-11-13T07:16:27.000Z",
-    recordCount: 41,
+    generatedAt: "2026-11-23T01:42:29.000Z",
+    recordCount: 42,
     chunkFiles: [
         "classFundData.chunk.001.js",
         "classFundData.chunk.002.js",
